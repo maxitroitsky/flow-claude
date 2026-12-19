@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "flow": { "type": "http", "url": "https://my.flowapp.space/api/mcp" }
+  }
+}

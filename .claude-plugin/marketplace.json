@@ -1,0 +1,8 @@
+{
+  "name": "flow",
+  "description": "Плагин личного бюджета Flow",
+  "owner": { "name": "Flow" },
+  "plugins": [
+    { "name": "flow", "source": "./plugins/flow", "description": "Расходы, доходы, хотелки и итоги бюджета Flow прямо в Claude" }
+  ]
+}

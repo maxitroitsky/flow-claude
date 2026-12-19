@@ -1,0 +1,10 @@
+{
+  "name": "flow",
+  "displayName": "Flow",
+  "version": "1.0.0",
+  "description": "Расходы, доходы, хотелки и итоги бюджета Flow прямо в Claude",
+  "author": { "name": "Flow", "url": "https://flowapp.space" },
+  "homepage": "https://flowapp.space",
+  "privacyPolicyUrl": "https://flowapp.space/privacy",
+  "keywords": ["budget", "finance", "expenses"]
+}
